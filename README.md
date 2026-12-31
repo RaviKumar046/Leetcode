@@ -15,4 +15,12 @@ My DSA solutions in C++
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/RaviKumar046/Leetcode/tree/master/0409-longest-palindrome) |
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/RaviKumar046/Leetcode/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/RaviKumar046/Leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
